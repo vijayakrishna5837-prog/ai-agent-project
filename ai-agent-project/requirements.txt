@@ -1,0 +1,8 @@
+# Core (no API key needed -- MockBackend works with nothing else installed)
+pytest==8.3.2
+
+# Optional: only needed if you use --backend openai
+openai==1.52.0
+
+# Optional: only needed if you use --backend anthropic
+anthropic==0.39.0
